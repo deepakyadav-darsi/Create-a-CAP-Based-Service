@@ -2,6 +2,12 @@
 
 Welcome to your new CAP project.
 
+This is a basic walkthrough to Create a CAP BASED Service.
+major take aways are 
+how to create schema.cds 
+how to create service.cds
+how to add data from csv file into Fiori Preview using namespace and entity.
+
 It contains these folders and files, following our recommended project layout:
 
 File or Folder | Purpose
